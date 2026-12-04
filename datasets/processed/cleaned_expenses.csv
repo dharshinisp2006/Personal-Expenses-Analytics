@@ -1,0 +1,501 @@
+Transaction_ID,Date,Category,Amount,Payment_Method,Description
+TXN0001,2026-01-01,Food,56.82,Debit Card,Breakfast at a local hotel
+TXN0002,2026-01-01,Food,325.12,UPI,Domino's pizza order
+TXN0003,2026-01-01,Groceries,121.43,Cash,Local kirana store purchase
+TXN0004,2026-01-02,Transport,366.5,Credit Card,Ola cab ride
+TXN0005,2026-01-02,Food,435.78,Cash,Zomato dinner order
+TXN0006,2026-01-03,Groceries,223.53,UPI,"Milk, vegetables and fruits"
+TXN0007,2026-01-03,Education,149.26,UPI,Photocopy and printing
+TXN0008,2026-01-04,Transport,53.64,UPI,Rapido bike ride
+TXN0009,2026-01-04,Food,1035.54,Debit Card,Restaurant dinner with friends
+TXN0010,2026-01-06,Transport,377.24,Debit Card,Metro card recharge
+TXN0011,2026-01-06,Shopping,409.58,UPI,Personal care items
+TXN0012,2026-01-07,Transport,389.25,Debit Card,Metro card recharge
+TXN0013,2026-01-09,Entertainment,180.03,Debit Card,Netflix monthly subscription
+TXN0014,2026-01-10,Bills,10597.06,UPI,Monthly room rent
+TXN0015,2026-01-10,Transport,81.38,UPI,Rapido bike ride
+TXN0016,2026-01-11,Shopping,2730.7,Cash,Footwear from a local store
+TXN0017,2026-01-11,Bills,974.56,UPI,Broadband bill
+TXN0018,2026-01-14,Food,1062.32,UPI,Restaurant dinner with friends
+TXN0019,2026-01-14,Bills,1119.68,Credit Card,Cooking gas refill
+TXN0020,2026-01-15,Food,132.0,Debit Card,Cafe coffee and snack
+TXN0021,2026-01-15,Education,693.59,UPI,College exam fee
+TXN0022,2026-01-16,Entertainment,165.38,UPI,Spotify Premium
+TXN0023,2026-01-16,Food,130.16,Debit Card,Cafe coffee and snack
+TXN0024,2026-01-17,Education,1968.26,UPI,Workshop registration fee
+TXN0025,2026-01-18,Food,296.17,Debit Card,Swiggy lunch order
+TXN0026,2026-01-18,Transport,62.88,Debit Card,Auto rickshaw fare
+TXN0027,2026-01-18,Healthcare,987.81,Cash,Dental checkup
+TXN0028,2026-01-19,Bills,983.82,Debit Card,Cooking gas refill
+TXN0029,2026-01-19,Groceries,1680.28,UPI,BigBasket weekly groceries
+TXN0030,2026-01-21,Entertainment,608.4,UPI,Netflix monthly subscription
+TXN0031,2026-01-21,Food,185.87,UPI,Breakfast at a local hotel
+TXN0032,2026-01-21,Groceries,802.94,Credit Card,DMart household items
+TXN0033,2026-01-22,Food,271.91,UPI,Zomato dinner order
+TXN0034,2026-01-23,Shopping,1160.3,UPI,Footwear from a local store
+TXN0035,2026-01-23,Bills,8714.61,UPI,Monthly room rent
+TXN0036,2026-01-23,Transport,71.97,UPI,Rapido bike ride
+TXN0037,2026-01-24,Food,50.48,Credit Card,Street food snacks
+TXN0038,2026-01-25,Transport,55.05,UPI,City bus ticket
+TXN0039,2026-01-25,Food,229.69,Credit Card,Cafe coffee and snack
+TXN0040,2026-01-27,Groceries,1672.48,UPI,DMart household items
+TXN0041,2026-01-28,Bills,515.93,UPI,Mobile recharge
+TXN0042,2026-01-28,Bills,10551.54,UPI,Monthly room rent
+TXN0043,2026-01-28,Transport,59.64,Credit Card,City bus ticket
+TXN0044,2026-01-29,Transport,186.54,UPI,Metro card recharge
+TXN0045,2026-01-30,Shopping,382.47,Cash,Mobile accessories
+TXN0046,2026-01-31,Shopping,1916.99,UPI,Myntra clothing purchase
+TXN0047,2026-01-31,Bills,1068.35,Cash,Cooking gas refill
+TXN0048,2026-01-31,Shopping,1611.69,UPI,Amazon order
+TXN0049,2026-01-31,Healthcare,1090.5,Cash,Doctor consultation
+TXN0050,2026-02-07,Transport,22.93,Debit Card,City bus ticket
+TXN0051,2026-02-07,Transport,35.3,UPI,City bus ticket
+TXN0052,2026-02-07,Food,222.52,UPI,Swiggy lunch order
+TXN0053,2026-02-07,Shopping,1393.28,Credit Card,Flipkart accessory
+TXN0054,2026-02-08,Groceries,447.41,Debit Card,"Milk, vegetables and fruits"
+TXN0055,2026-02-09,Food,698.33,UPI,Restaurant dinner with friends
+TXN0056,2026-02-09,Food,120.17,Debit Card,Swiggy lunch order
+TXN0057,2026-02-10,Bills,12007.92,UPI,Monthly room rent
+TXN0058,2026-02-10,Groceries,395.08,UPI,Local kirana store purchase
+TXN0059,2026-02-10,Shopping,297.81,Credit Card,Personal care items
+TXN0060,2026-02-11,Bills,1130.78,Debit Card,Cooking gas refill
+TXN0061,2026-02-11,Healthcare,1002.93,Credit Card,Doctor consultation
+TXN0062,2026-02-12,Shopping,3885.84,UPI,Amazon order
+TXN0063,2026-02-13,Food,131.99,UPI,College canteen meal
+TXN0064,2026-02-13,Groceries,2617.53,UPI,Reliance Smart grocery run
+TXN0065,2026-02-13,Entertainment,153.61,UPI,Spotify Premium
+TXN0066,2026-02-15,Entertainment,269.42,UPI,PVR movie tickets
+TXN0067,2026-02-16,Food,1699.06,Debit Card,Restaurant dinner with friends
+TXN0068,2026-02-19,Healthcare,345.63,Cash,Pharmacy medicines
+TXN0069,2026-02-19,Entertainment,904.69,UPI,Weekend outing
+TXN0070,2026-02-20,Groceries,1921.79,Debit Card,DMart household items
+TXN0071,2026-02-21,Transport,51.56,UPI,Rapido bike ride
+TXN0072,2026-02-21,Groceries,428.33,UPI,Local kirana store purchase
+TXN0073,2026-02-22,Shopping,510.44,Credit Card,Flipkart accessory
+TXN0074,2026-02-24,Travel,8803.18,Debit Card,Domestic flight ticket
+TXN0075,2026-02-25,Transport,23.46,Debit Card,City bus ticket
+TXN0076,2026-02-26,Entertainment,1319.23,UPI,Weekend outing
+TXN0077,2026-02-26,Shopping,1347.64,UPI,Footwear from a local store
+TXN0078,2026-02-26,Education,127.32,UPI,Photocopy and printing
+TXN0079,2026-03-01,Groceries,577.45,UPI,Blinkit quick grocery order
+TXN0080,2026-03-01,Transport,93.26,UPI,Auto rickshaw fare
+TXN0081,2026-03-02,Bills,2490.82,Debit Card,Electricity bill
+TXN0082,2026-03-04,Food,113.97,UPI,Cafe coffee and snack
+TXN0083,2026-03-04,Bills,10177.87,Debit Card,Monthly room rent
+TXN0084,2026-03-05,Travel,664.78,UPI,Intercity bus ticket
+TXN0085,2026-03-06,Healthcare,825.95,UPI,Apollo Pharmacy purchase
+TXN0086,2026-03-06,Travel,342.56,Cash,Cab to the railway station
+TXN0087,2026-03-08,Bills,751.44,UPI,Broadband bill
+TXN0088,2026-03-09,Entertainment,749.45,Cash,PVR movie tickets
+TXN0089,2026-03-10,Bills,339.91,UPI,Mobile recharge
+TXN0090,2026-03-10,Entertainment,1961.54,UPI,Weekend outing
+TXN0091,2026-03-11,Travel,1484.95,UPI,Intercity bus ticket
+TXN0092,2026-03-12,Groceries,1771.67,Debit Card,Reliance Smart grocery run
+TXN0093,2026-03-12,Food,154.85,Debit Card,Breakfast at a local hotel
+TXN0094,2026-03-15,Food,812.74,Cash,Restaurant dinner with friends
+TXN0095,2026-03-15,Food,81.65,UPI,College canteen meal
+TXN0096,2026-03-17,Food,789.54,UPI,Domino's pizza order
+TXN0097,2026-03-18,Transport,161.75,Cash,Auto rickshaw fare
+TXN0098,2026-03-20,Food,210.08,UPI,Cafe coffee and snack
+TXN0099,2026-03-22,Transport,760.97,Debit Card,Petrol fill
+TXN0100,2026-03-23,Entertainment,391.0,UPI,PVR movie tickets
+TXN0101,2026-03-26,Food,346.46,Debit Card,Domino's pizza order
+TXN0102,2026-03-26,Shopping,683.09,Debit Card,Personal care items
+TXN0103,2026-03-27,Groceries,732.95,Cash,DMart household items
+TXN0104,2026-03-27,Entertainment,439.1,Debit Card,PVR movie tickets
+TXN0105,2026-03-27,Travel,832.55,UPI,Intercity bus ticket
+TXN0106,2026-03-28,Shopping,2927.82,UPI,Flipkart accessory
+TXN0107,2026-03-29,Transport,98.69,UPI,Ola cab ride
+TXN0108,2026-03-29,Healthcare,1261.67,UPI,Doctor consultation
+TXN0109,2026-03-30,Transport,24.31,UPI,City bus ticket
+TXN0110,2026-03-30,Bills,1000.23,Cash,Cooking gas refill
+TXN0111,2026-03-30,Healthcare,412.84,UPI,Apollo Pharmacy purchase
+TXN0112,2026-03-31,Shopping,2885.63,Cash,Amazon order
+TXN0113,2026-03-31,Transport,405.92,Credit Card,Metro card recharge
+TXN0114,2026-03-31,Food,208.22,Credit Card,Breakfast at a local hotel
+TXN0115,2026-04-02,Food,74.74,Credit Card,Street food snacks
+TXN0116,2026-04-03,Transport,400.74,UPI,Uber ride
+TXN0117,2026-04-04,Shopping,1556.18,UPI,Myntra clothing purchase
+TXN0118,2026-04-05,Education,272.46,Debit Card,Workshop registration fee
+TXN0119,2026-04-06,Travel,212.3,Cash,Cab to the railway station
+TXN0120,2026-04-07,Entertainment,175.17,Debit Card,Spotify Premium
+TXN0121,2026-04-08,Food,183.87,UPI,Breakfast at a local hotel
+TXN0122,2026-04-08,Food,291.88,UPI,Domino's pizza order
+TXN0123,2026-04-09,Groceries,957.81,UPI,BigBasket weekly groceries
+TXN0124,2026-04-09,Food,374.88,Debit Card,Swiggy lunch order
+TXN0125,2026-04-11,Transport,152.33,UPI,Ola cab ride
+TXN0126,2026-04-11,Bills,1144.42,UPI,Cooking gas refill
+TXN0127,2026-04-12,Groceries,219.18,Credit Card,"Milk, vegetables and fruits"
+TXN0128,2026-04-13,Food,83.82,UPI,Street food snacks
+TXN0129,2026-04-14,Food,1256.94,Debit Card,Restaurant dinner with friends
+TXN0130,2026-04-14,Healthcare,411.49,Cash,Diagnostic lab test
+TXN0131,2026-04-14,Travel,3808.64,Credit Card,Hotel stay
+TXN0132,2026-04-16,Food,104.46,UPI,College canteen meal
+TXN0133,2026-04-16,Shopping,2106.69,Debit Card,Footwear from a local store
+TXN0134,2026-04-17,Shopping,839.42,UPI,Myntra clothing purchase
+TXN0135,2026-04-18,Food,231.16,Credit Card,Zomato dinner order
+TXN0136,2026-04-19,Food,449.54,UPI,Swiggy lunch order
+TXN0137,2026-04-19,Bills,2234.82,UPI,Electricity bill
+TXN0138,2026-04-20,Groceries,2209.61,UPI,DMart household items
+TXN0139,2026-04-20,Transport,138.54,UPI,Uber ride
+TXN0140,2026-04-20,Entertainment,443.45,Debit Card,Mobile game recharge
+TXN0141,2026-04-21,Entertainment,586.17,Credit Card,Weekend outing
+TXN0142,2026-04-21,Groceries,185.09,UPI,"Milk, vegetables and fruits"
+TXN0143,2026-04-22,Entertainment,99.81,UPI,Mobile game recharge
+TXN0144,2026-04-22,Food,602.72,Credit Card,Zomato dinner order
+TXN0145,2026-04-22,Shopping,266.34,UPI,Personal care items
+TXN0146,2026-04-23,Bills,12908.09,UPI,Monthly room rent
+TXN0147,2026-04-24,Food,610.21,Debit Card,Domino's pizza order
+TXN0148,2026-04-25,Entertainment,344.98,Debit Card,PVR movie tickets
+TXN0149,2026-04-25,Groceries,703.94,Debit Card,Blinkit quick grocery order
+TXN0150,2026-04-25,Food,267.55,UPI,Zomato dinner order
+TXN0151,2026-04-26,Transport,56.59,Debit Card,Auto rickshaw fare
+TXN0152,2026-04-27,Food,928.13,Debit Card,Domino's pizza order
+TXN0153,2026-04-27,Bills,892.84,UPI,Mobile recharge
+TXN0154,2026-04-28,Food,42.64,UPI,College canteen meal
+TXN0155,2026-04-29,Groceries,282.27,UPI,Blinkit quick grocery order
+TXN0156,2026-04-29,Healthcare,487.2,UPI,Pharmacy medicines
+TXN0157,2026-04-30,Groceries,1062.83,Debit Card,BigBasket weekly groceries
+TXN0158,2026-05-01,Transport,22.36,UPI,City bus ticket
+TXN0159,2026-05-02,Bills,222.87,UPI,Mobile recharge
+TXN0160,2026-05-02,Food,888.81,UPI,Domino's pizza order
+TXN0161,2026-05-02,Groceries,638.76,UPI,Reliance Smart grocery run
+TXN0162,2026-05-04,Transport,49.76,UPI,Auto rickshaw fare
+TXN0163,2026-05-04,Food,153.51,Credit Card,Street food snacks
+TXN0164,2026-05-05,Entertainment,676.67,UPI,PVR movie tickets
+TXN0165,2026-05-05,Groceries,301.57,UPI,Local kirana store purchase
+TXN0166,2026-05-06,Entertainment,174.97,UPI,Spotify Premium
+TXN0167,2026-05-06,Groceries,2038.58,UPI,Reliance Smart grocery run
+TXN0168,2026-05-07,Entertainment,169.35,Debit Card,Spotify Premium
+TXN0169,2026-05-07,Entertainment,364.97,UPI,College fest ticket
+TXN0170,2026-05-07,Groceries,320.65,UPI,"Milk, vegetables and fruits"
+TXN0171,2026-05-08,Transport,114.61,UPI,Auto rickshaw fare
+TXN0172,2026-05-09,Food,78.03,Credit Card,College canteen meal
+TXN0173,2026-05-14,Food,196.32,UPI,Swiggy lunch order
+TXN0174,2026-05-14,Transport,129.94,Credit Card,Rapido bike ride
+TXN0175,2026-05-14,Shopping,2487.77,UPI,Myntra clothing purchase
+TXN0176,2026-05-15,Food,45.81,Cash,College canteen meal
+TXN0177,2026-05-16,Groceries,409.95,UPI,"Milk, vegetables and fruits"
+TXN0178,2026-05-16,Entertainment,1037.03,UPI,Weekend outing
+TXN0179,2026-05-17,Food,865.35,UPI,Domino's pizza order
+TXN0180,2026-05-20,Shopping,406.97,UPI,Personal care items
+TXN0181,2026-05-21,Shopping,3016.12,UPI,Flipkart accessory
+TXN0182,2026-05-21,Bills,952.72,UPI,Cooking gas refill
+TXN0183,2026-05-21,Healthcare,1041.35,Debit Card,Doctor consultation
+TXN0184,2026-05-22,Shopping,692.93,UPI,Flipkart accessory
+TXN0185,2026-05-22,Groceries,1799.68,UPI,Reliance Smart grocery run
+TXN0186,2026-05-23,Groceries,365.88,Debit Card,Local kirana store purchase
+TXN0187,2026-05-24,Transport,205.61,UPI,Ola cab ride
+TXN0188,2026-05-24,Groceries,1811.7,UPI,DMart household items
+TXN0189,2026-05-24,Food,51.36,Credit Card,College canteen meal
+TXN0190,2026-05-24,Shopping,1860.8,Credit Card,Footwear from a local store
+TXN0191,2026-05-25,Healthcare,524.92,Cash,Diagnostic lab test
+TXN0192,2026-05-26,Entertainment,378.13,UPI,Netflix monthly subscription
+TXN0193,2026-05-27,Food,137.71,Cash,Street food snacks
+TXN0194,2026-05-29,Food,584.84,UPI,Zomato dinner order
+TXN0195,2026-05-29,Healthcare,2991.69,Debit Card,Dental checkup
+TXN0196,2026-05-30,Entertainment,341.68,UPI,Mobile game recharge
+TXN0197,2026-05-31,Education,126.65,UPI,Photocopy and printing
+TXN0198,2026-06-01,Bills,888.07,UPI,Cooking gas refill
+TXN0199,2026-06-01,Healthcare,360.74,Debit Card,Pharmacy medicines
+TXN0200,2026-06-01,Groceries,318.93,UPI,Local kirana store purchase
+TXN0201,2026-06-01,Food,946.37,Cash,Domino's pizza order
+TXN0202,2026-06-02,Shopping,384.68,Credit Card,Mobile accessories
+TXN0203,2026-06-02,Groceries,2253.96,UPI,Reliance Smart grocery run
+TXN0204,2026-06-02,Transport,142.48,UPI,Ola cab ride
+TXN0205,2026-06-03,Entertainment,140.98,UPI,Spotify Premium
+TXN0206,2026-06-03,Groceries,1345.72,Credit Card,BigBasket weekly groceries
+TXN0207,2026-06-04,Food,957.94,Cash,Restaurant dinner with friends
+TXN0208,2026-06-05,Bills,471.87,UPI,Water bill
+TXN0209,2026-06-05,Food,98.63,UPI,Breakfast at a local hotel
+TXN0210,2026-06-07,Food,54.34,UPI,Street food snacks
+TXN0211,2026-06-07,Shopping,729.77,Debit Card,Personal care items
+TXN0212,2026-06-08,Travel,1235.22,UPI,Intercity bus ticket
+TXN0213,2026-06-08,Food,807.05,UPI,Domino's pizza order
+TXN0214,2026-06-09,Groceries,1563.86,Debit Card,BigBasket weekly groceries
+TXN0215,2026-06-10,Transport,80.12,Debit Card,Auto rickshaw fare
+TXN0216,2026-06-10,Entertainment,1373.01,Debit Card,Weekend outing
+TXN0217,2026-06-11,Healthcare,2133.85,UPI,Dental checkup
+TXN0218,2026-06-12,Groceries,1458.33,UPI,Reliance Smart grocery run
+TXN0219,2026-06-13,Bills,630.11,UPI,Broadband bill
+TXN0220,2026-06-13,Groceries,177.97,UPI,"Milk, vegetables and fruits"
+TXN0221,2026-06-13,Groceries,851.66,UPI,Blinkit quick grocery order
+TXN0222,2026-06-13,Food,79.18,Debit Card,Street food snacks
+TXN0223,2026-06-14,Transport,115.04,Credit Card,Auto rickshaw fare
+TXN0224,2026-06-14,Bills,1109.49,UPI,Broadband bill
+TXN0225,2026-06-14,Groceries,2674.7,Credit Card,Reliance Smart grocery run
+TXN0226,2026-06-15,Bills,1061.67,UPI,Broadband bill
+TXN0227,2026-06-16,Transport,160.92,UPI,Ola cab ride
+TXN0228,2026-06-18,Food,82.01,Credit Card,Street food snacks
+TXN0229,2026-06-19,Transport,40.1,UPI,Rapido bike ride
+TXN0230,2026-06-20,Food,1485.29,UPI,Restaurant dinner with friends
+TXN0231,2026-06-20,Groceries,410.76,Debit Card,Blinkit quick grocery order
+TXN0232,2026-06-21,Bills,544.17,UPI,Broadband bill
+TXN0233,2026-06-21,Healthcare,1837.25,Cash,Dental checkup
+TXN0234,2026-06-23,Healthcare,1572.57,Credit Card,Dental checkup
+TXN0235,2026-06-24,Travel,2875.76,Credit Card,Hotel stay
+TXN0236,2026-06-25,Education,548.36,Credit Card,Textbook from the college store
+TXN0237,2026-06-26,Groceries,1775.16,UPI,Reliance Smart grocery run
+TXN0238,2026-06-27,Bills,107.61,UPI,Water bill
+TXN0239,2026-06-28,Education,1176.26,UPI,Workshop registration fee
+TXN0240,2026-06-28,Shopping,313.66,Credit Card,Mobile accessories
+TXN0241,2026-06-28,Shopping,2243.27,Cash,Amazon order
+TXN0242,2026-06-29,Transport,328.96,UPI,Ola cab ride
+TXN0243,2026-06-30,Food,324.31,Credit Card,Swiggy lunch order
+TXN0244,2026-06-30,Shopping,1877.55,UPI,Mobile accessories
+TXN0245,2026-06-30,Shopping,579.68,UPI,Personal care items
+TXN0246,2026-07-01,Transport,349.59,Credit Card,Uber ride
+TXN0247,2026-07-02,Healthcare,973.0,Cash,Apollo Pharmacy purchase
+TXN0248,2026-07-03,Entertainment,128.03,UPI,Spotify Premium
+TXN0249,2026-07-03,Entertainment,656.6,UPI,Weekend outing
+TXN0250,2026-07-03,Food,83.35,UPI,College canteen meal
+TXN0251,2026-07-03,Transport,397.38,UPI,Metro card recharge
+TXN0252,2026-07-04,Education,78.08,UPI,Photocopy and printing
+TXN0253,2026-07-05,Food,519.56,UPI,Zomato dinner order
+TXN0254,2026-07-05,Food,104.78,UPI,Breakfast at a local hotel
+TXN0255,2026-07-05,Entertainment,961.04,UPI,Weekend outing
+TXN0256,2026-07-05,Shopping,2449.07,UPI,Footwear from a local store
+TXN0257,2026-07-07,Education,2938.99,UPI,College exam fee
+TXN0258,2026-07-07,Food,193.17,UPI,Breakfast at a local hotel
+TXN0259,2026-07-08,Shopping,508.08,Credit Card,Myntra clothing purchase
+TXN0260,2026-07-08,Food,153.88,UPI,Street food snacks
+TXN0261,2026-07-08,Shopping,3433.86,Cash,Footwear from a local store
+TXN0262,2026-07-09,Transport,467.53,Debit Card,Metro card recharge
+TXN0263,2026-07-09,Transport,336.08,Credit Card,Metro card recharge
+TXN0264,2026-07-11,Groceries,539.86,Debit Card,Local kirana store purchase
+TXN0265,2026-07-11,Food,112.11,Cash,College canteen meal
+TXN0266,2026-07-11,Transport,225.9,UPI,Metro card recharge
+TXN0267,2026-07-13,Groceries,1082.32,UPI,Reliance Smart grocery run
+TXN0268,2026-07-13,Food,429.65,UPI,Zomato dinner order
+TXN0269,2026-07-13,Entertainment,136.35,Cash,Spotify Premium
+TXN0270,2026-07-13,Food,151.03,Debit Card,Breakfast at a local hotel
+TXN0271,2026-07-14,Food,69.61,UPI,Breakfast at a local hotel
+TXN0272,2026-07-14,Food,188.34,UPI,Cafe coffee and snack
+TXN0273,2026-07-16,Food,98.87,Debit Card,Street food snacks
+TXN0274,2026-07-17,Food,209.31,Credit Card,Zomato dinner order
+TXN0275,2026-07-17,Bills,2459.93,Cash,Electricity bill
+TXN0276,2026-07-20,Groceries,999.46,UPI,DMart household items
+TXN0277,2026-07-21,Transport,421.83,UPI,Ola cab ride
+TXN0278,2026-07-21,Transport,111.12,UPI,Rapido bike ride
+TXN0279,2026-07-22,Food,319.64,UPI,Cafe coffee and snack
+TXN0280,2026-07-22,Food,572.85,Credit Card,Domino's pizza order
+TXN0281,2026-07-22,Bills,899.82,Cash,Cooking gas refill
+TXN0282,2026-07-23,Education,1429.87,UPI,Workshop registration fee
+TXN0283,2026-07-23,Food,83.76,UPI,Street food snacks
+TXN0284,2026-07-24,Bills,409.96,UPI,Water bill
+TXN0285,2026-07-24,Bills,891.89,UPI,Cooking gas refill
+TXN0286,2026-07-25,Entertainment,439.26,Debit Card,College fest ticket
+TXN0287,2026-07-26,Food,463.26,UPI,Restaurant dinner with friends
+TXN0288,2026-07-26,Bills,1122.13,Cash,Cooking gas refill
+TXN0289,2026-07-28,Food,55.98,Credit Card,Breakfast at a local hotel
+TXN0290,2026-07-29,Shopping,2044.55,Credit Card,Mobile accessories
+TXN0291,2026-08-01,Food,1438.72,UPI,Restaurant dinner with friends
+TXN0292,2026-08-02,Food,82.65,UPI,Street food snacks
+TXN0293,2026-08-03,Bills,868.72,Cash,Electricity bill
+TXN0294,2026-08-03,Bills,287.5,UPI,Water bill
+TXN0295,2026-08-03,Food,145.46,UPI,College canteen meal
+TXN0296,2026-08-04,Bills,574.96,UPI,Mobile recharge
+TXN0297,2026-08-04,Transport,40.4,UPI,City bus ticket
+TXN0298,2026-08-06,Food,114.57,Debit Card,Cafe coffee and snack
+TXN0299,2026-08-07,Food,274.34,UPI,Cafe coffee and snack
+TXN0300,2026-08-08,Groceries,2064.79,Debit Card,DMart household items
+TXN0301,2026-08-10,Education,1973.2,Debit Card,Online course fee
+TXN0302,2026-08-11,Education,1075.15,Cash,Workshop registration fee
+TXN0303,2026-08-13,Shopping,310.94,Credit Card,Personal care items
+TXN0304,2026-08-15,Groceries,335.01,Debit Card,Blinkit quick grocery order
+TXN0305,2026-08-15,Food,177.86,UPI,Swiggy lunch order
+TXN0306,2026-08-15,Entertainment,544.69,Cash,College fest ticket
+TXN0307,2026-08-16,Bills,259.87,Debit Card,Water bill
+TXN0308,2026-08-18,Groceries,651.55,UPI,Local kirana store purchase
+TXN0309,2026-08-19,Transport,119.45,UPI,Uber ride
+TXN0310,2026-08-19,Transport,220.85,Cash,Uber ride
+TXN0311,2026-08-20,Food,1311.22,UPI,Restaurant dinner with friends
+TXN0312,2026-08-20,Education,296.3,Debit Card,Notebooks and pens
+TXN0313,2026-08-20,Food,101.8,Cash,Cafe coffee and snack
+TXN0314,2026-08-20,Shopping,744.46,Debit Card,Personal care items
+TXN0315,2026-08-21,Food,399.34,UPI,Swiggy lunch order
+TXN0316,2026-08-21,Healthcare,733.96,Debit Card,Pharmacy medicines
+TXN0317,2026-08-21,Food,310.14,UPI,Cafe coffee and snack
+TXN0318,2026-08-22,Groceries,958.95,UPI,Reliance Smart grocery run
+TXN0319,2026-08-25,Shopping,2074.51,UPI,Myntra clothing purchase
+TXN0320,2026-08-26,Food,90.79,UPI,Street food snacks
+TXN0321,2026-08-26,Food,391.77,UPI,Domino's pizza order
+TXN0322,2026-08-26,Groceries,834.5,UPI,Blinkit quick grocery order
+TXN0323,2026-08-26,Groceries,780.88,UPI,BigBasket weekly groceries
+TXN0324,2026-08-27,Healthcare,2362.48,Cash,Dental checkup
+TXN0325,2026-08-27,Groceries,1477.45,UPI,Reliance Smart grocery run
+TXN0326,2026-08-27,Transport,436.82,Cash,Ola cab ride
+TXN0327,2026-08-28,Groceries,2235.52,Debit Card,BigBasket weekly groceries
+TXN0328,2026-09-01,Bills,2026.33,UPI,Electricity bill
+TXN0329,2026-09-02,Healthcare,1321.6,Debit Card,Doctor consultation
+TXN0330,2026-09-03,Transport,538.24,Cash,Petrol fill
+TXN0331,2026-09-03,Groceries,660.24,UPI,Local kirana store purchase
+TXN0332,2026-09-04,Food,120.68,UPI,College canteen meal
+TXN0333,2026-09-04,Shopping,314.97,Credit Card,Flipkart accessory
+TXN0334,2026-09-04,Shopping,382.39,Credit Card,Flipkart accessory
+TXN0335,2026-09-04,Food,278.28,UPI,Domino's pizza order
+TXN0336,2026-09-05,Entertainment,597.44,UPI,Weekend outing
+TXN0337,2026-09-05,Entertainment,716.17,UPI,PVR movie tickets
+TXN0338,2026-09-08,Transport,308.09,Cash,Metro card recharge
+TXN0339,2026-09-09,Transport,465.91,Credit Card,Uber ride
+TXN0340,2026-09-10,Transport,129.0,Debit Card,Auto rickshaw fare
+TXN0341,2026-09-12,Transport,275.14,Credit Card,Metro card recharge
+TXN0342,2026-09-13,Shopping,287.71,UPI,Flipkart accessory
+TXN0343,2026-09-13,Groceries,316.05,Cash,Local kirana store purchase
+TXN0344,2026-09-14,Entertainment,124.5,Debit Card,Spotify Premium
+TXN0345,2026-09-15,Transport,86.13,Debit Card,Ola cab ride
+TXN0346,2026-09-15,Entertainment,172.38,Credit Card,Spotify Premium
+TXN0347,2026-09-16,Entertainment,521.72,UPI,PVR movie tickets
+TXN0348,2026-09-17,Groceries,640.46,Debit Card,Local kirana store purchase
+TXN0349,2026-09-17,Groceries,817.7,Debit Card,Blinkit quick grocery order
+TXN0350,2026-09-18,Shopping,1642.91,UPI,Myntra clothing purchase
+TXN0351,2026-09-18,Transport,418.4,UPI,Petrol fill
+TXN0352,2026-09-19,Food,62.59,Credit Card,College canteen meal
+TXN0353,2026-09-21,Transport,333.69,Credit Card,Metro card recharge
+TXN0354,2026-09-21,Bills,344.02,UPI,Water bill
+TXN0355,2026-09-22,Healthcare,808.15,UPI,Pharmacy medicines
+TXN0356,2026-09-24,Groceries,336.16,Cash,"Milk, vegetables and fruits"
+TXN0357,2026-09-25,Food,47.97,UPI,Street food snacks
+TXN0358,2026-09-25,Food,142.57,Cash,Breakfast at a local hotel
+TXN0359,2026-09-25,Transport,424.58,UPI,Uber ride
+TXN0360,2026-09-26,Transport,169.72,Credit Card,Ola cab ride
+TXN0361,2026-09-26,Shopping,576.11,UPI,Personal care items
+TXN0362,2026-09-27,Food,149.51,Debit Card,Cafe coffee and snack
+TXN0363,2026-09-27,Food,184.31,UPI,Cafe coffee and snack
+TXN0364,2026-09-28,Food,279.21,UPI,Cafe coffee and snack
+TXN0365,2026-09-28,Bills,7808.85,UPI,Monthly room rent
+TXN0366,2026-09-29,Food,105.32,UPI,College canteen meal
+TXN0367,2026-09-29,Entertainment,394.3,UPI,Netflix monthly subscription
+TXN0368,2026-10-01,Shopping,167.64,UPI,Mobile accessories
+TXN0369,2026-10-02,Shopping,2579.49,Debit Card,Footwear from a local store
+TXN0370,2026-10-02,Transport,325.07,UPI,Metro card recharge
+TXN0371,2026-10-03,Food,97.28,UPI,Breakfast at a local hotel
+TXN0372,2026-10-04,Education,97.89,Cash,Photocopy and printing
+TXN0373,2026-10-05,Food,564.6,Cash,Zomato dinner order
+TXN0374,2026-10-05,Entertainment,530.55,Cash,PVR movie tickets
+TXN0375,2026-10-06,Groceries,1720.96,Cash,Reliance Smart grocery run
+TXN0376,2026-10-06,Bills,1322.13,Cash,Broadband bill
+TXN0377,2026-10-08,Transport,91.12,Debit Card,Ola cab ride
+TXN0378,2026-10-09,Shopping,711.57,UPI,Personal care items
+TXN0379,2026-10-09,Bills,13368.23,Credit Card,Monthly room rent
+TXN0380,2026-10-10,Transport,384.56,UPI,Ola cab ride
+TXN0381,2026-10-10,Food,293.6,Debit Card,Swiggy lunch order
+TXN0382,2026-10-11,Entertainment,571.8,UPI,PVR movie tickets
+TXN0383,2026-10-11,Food,1725.82,UPI,Restaurant dinner with friends
+TXN0384,2026-10-12,Groceries,85.77,Debit Card,"Milk, vegetables and fruits"
+TXN0385,2026-10-12,Education,175.9,UPI,Photocopy and printing
+TXN0386,2026-10-12,Shopping,3025.56,UPI,Flipkart accessory
+TXN0387,2026-10-13,Shopping,1760.76,UPI,Mobile accessories
+TXN0388,2026-10-14,Groceries,2360.63,UPI,Reliance Smart grocery run
+TXN0389,2026-10-15,Entertainment,700.82,UPI,PVR movie tickets
+TXN0390,2026-10-16,Shopping,458.75,Cash,Amazon order
+TXN0391,2026-10-17,Shopping,1584.03,Cash,Footwear from a local store
+TXN0392,2026-10-17,Groceries,449.77,Debit Card,"Milk, vegetables and fruits"
+TXN0393,2026-10-17,Education,602.3,UPI,Online course fee
+TXN0394,2026-10-19,Healthcare,105.65,UPI,Pharmacy medicines
+TXN0395,2026-10-20,Bills,972.74,UPI,Cooking gas refill
+TXN0396,2026-10-20,Shopping,2418.47,Credit Card,Flipkart accessory
+TXN0397,2026-10-20,Groceries,712.7,UPI,Blinkit quick grocery order
+TXN0398,2026-10-21,Food,670.56,Credit Card,Zomato dinner order
+TXN0399,2026-10-22,Education,379.7,UPI,Workshop registration fee
+TXN0400,2026-10-23,Entertainment,359.62,Cash,College fest ticket
+TXN0401,2026-10-23,Healthcare,795.42,Cash,Apollo Pharmacy purchase
+TXN0402,2026-10-25,Entertainment,456.35,UPI,Mobile game recharge
+TXN0403,2026-10-27,Entertainment,193.28,Debit Card,Mobile game recharge
+TXN0404,2026-10-27,Food,64.07,Credit Card,College canteen meal
+TXN0405,2026-10-28,Food,104.66,UPI,Breakfast at a local hotel
+TXN0406,2026-10-29,Bills,992.42,UPI,Mobile recharge
+TXN0407,2026-11-01,Groceries,626.24,UPI,Local kirana store purchase
+TXN0408,2026-11-02,Groceries,391.28,UPI,"Milk, vegetables and fruits"
+TXN0409,2026-11-02,Entertainment,141.98,Debit Card,Mobile game recharge
+TXN0410,2026-11-03,Food,244.36,Credit Card,Cafe coffee and snack
+TXN0411,2026-11-03,Food,45.69,UPI,Street food snacks
+TXN0412,2026-11-04,Education,71.46,Debit Card,Photocopy and printing
+TXN0413,2026-11-04,Transport,370.67,Credit Card,Uber ride
+TXN0414,2026-11-04,Transport,145.98,Debit Card,Rapido bike ride
+TXN0415,2026-11-04,Transport,1061.29,UPI,Petrol fill
+TXN0416,2026-11-05,Shopping,2298.63,UPI,Amazon order
+TXN0417,2026-11-06,Groceries,842.84,Debit Card,Blinkit quick grocery order
+TXN0418,2026-11-07,Entertainment,161.69,Debit Card,Spotify Premium
+TXN0419,2026-11-07,Food,226.11,Debit Card,Swiggy lunch order
+TXN0420,2026-11-07,Bills,1285.19,Debit Card,Electricity bill
+TXN0421,2026-11-07,Shopping,1972.82,Debit Card,Flipkart accessory
+TXN0422,2026-11-08,Groceries,348.4,UPI,Blinkit quick grocery order
+TXN0423,2026-11-08,Food,65.19,UPI,Street food snacks
+TXN0424,2026-11-08,Groceries,150.8,UPI,Blinkit quick grocery order
+TXN0425,2026-11-08,Groceries,2426.75,Cash,Reliance Smart grocery run
+TXN0426,2026-11-09,Entertainment,795.85,UPI,PVR movie tickets
+TXN0427,2026-11-09,Healthcare,2438.86,UPI,Diagnostic lab test
+TXN0428,2026-11-10,Shopping,2389.4,Debit Card,Flipkart accessory
+TXN0429,2026-11-10,Food,218.37,UPI,Breakfast at a local hotel
+TXN0430,2026-11-11,Food,693.96,Cash,Domino's pizza order
+TXN0431,2026-11-11,Transport,102.94,Credit Card,Auto rickshaw fare
+TXN0432,2026-11-12,Education,25.77,UPI,Photocopy and printing
+TXN0433,2026-11-13,Entertainment,725.06,Credit Card,PVR movie tickets
+TXN0434,2026-11-13,Education,1556.84,Debit Card,College exam fee
+TXN0435,2026-11-14,Travel,592.63,Credit Card,Cab to the railway station
+TXN0436,2026-11-16,Shopping,2008.23,Debit Card,Mobile accessories
+TXN0437,2026-11-16,Entertainment,426.04,UPI,PVR movie tickets
+TXN0438,2026-11-17,Entertainment,432.85,Credit Card,Weekend outing
+TXN0439,2026-11-18,Transport,268.17,Debit Card,Uber ride
+TXN0440,2026-11-18,Entertainment,1275.31,UPI,Weekend outing
+TXN0441,2026-11-20,Bills,727.25,UPI,Broadband bill
+TXN0442,2026-11-20,Shopping,197.34,Cash,Personal care items
+TXN0443,2026-11-20,Food,311.06,Credit Card,Swiggy lunch order
+TXN0444,2026-11-22,Food,730.29,Debit Card,Zomato dinner order
+TXN0445,2026-11-23,Transport,264.3,Cash,Petrol fill
+TXN0446,2026-11-24,Transport,54.54,Debit Card,City bus ticket
+TXN0447,2026-11-24,Transport,190.37,UPI,Metro card recharge
+TXN0448,2026-11-26,Food,261.92,Debit Card,Zomato dinner order
+TXN0449,2026-11-26,Groceries,1746.78,Credit Card,Reliance Smart grocery run
+TXN0450,2026-11-26,Groceries,2299.57,Debit Card,BigBasket weekly groceries
+TXN0451,2026-11-26,Education,1213.1,Debit Card,Textbook from the college store
+TXN0452,2026-11-28,Groceries,2854.79,UPI,DMart household items
+TXN0453,2026-11-28,Shopping,3466.95,UPI,Footwear from a local store
+TXN0454,2026-11-28,Food,1439.66,UPI,Restaurant dinner with friends
+TXN0455,2026-11-28,Education,173.81,UPI,Photocopy and printing
+TXN0456,2026-12-01,Healthcare,598.47,Debit Card,Pharmacy medicines
+TXN0457,2026-12-01,Shopping,992.88,Debit Card,Mobile accessories
+TXN0458,2026-12-02,Bills,522.14,Credit Card,Broadband bill
+TXN0459,2026-12-02,Groceries,2422.73,Cash,BigBasket weekly groceries
+TXN0460,2026-12-03,Travel,477.71,UPI,Intercity bus ticket
+TXN0461,2026-12-04,Shopping,788.86,UPI,Flipkart accessory
+TXN0462,2026-12-04,Entertainment,168.93,UPI,Spotify Premium
+TXN0463,2026-12-05,Education,1985.25,Debit Card,Workshop registration fee
+TXN0464,2026-12-06,Healthcare,1442.7,UPI,Doctor consultation
+TXN0465,2026-12-07,Food,375.63,Cash,Swiggy lunch order
+TXN0466,2026-12-08,Bills,625.94,UPI,Broadband bill
+TXN0467,2026-12-09,Travel,1527.74,UPI,Intercity bus ticket
+TXN0468,2026-12-10,Food,217.38,UPI,Breakfast at a local hotel
+TXN0469,2026-12-13,Bills,582.57,UPI,Electricity bill
+TXN0470,2026-12-14,Food,357.47,UPI,Domino's pizza order
+TXN0471,2026-12-14,Education,1775.15,Credit Card,Workshop registration fee
+TXN0472,2026-12-15,Shopping,3258.34,UPI,Amazon order
+TXN0473,2026-12-16,Bills,11886.16,UPI,Monthly room rent
+TXN0474,2026-12-16,Entertainment,1494.76,UPI,Weekend outing
+TXN0475,2026-12-17,Bills,981.56,Debit Card,Mobile recharge
+TXN0476,2026-12-17,Food,253.23,Debit Card,Domino's pizza order
+TXN0477,2026-12-17,Shopping,1284.91,Credit Card,Mobile accessories
+TXN0478,2026-12-18,Transport,198.58,UPI,Ola cab ride
+TXN0479,2026-12-18,Groceries,2755.89,UPI,Reliance Smart grocery run
+TXN0480,2026-12-18,Groceries,343.07,UPI,Blinkit quick grocery order
+TXN0481,2026-12-18,Healthcare,848.46,UPI,Apollo Pharmacy purchase
+TXN0482,2026-12-20,Healthcare,628.67,UPI,Apollo Pharmacy purchase
+TXN0483,2026-12-21,Travel,668.32,Debit Card,Intercity bus ticket
+TXN0484,2026-12-23,Transport,34.06,UPI,City bus ticket
+TXN0485,2026-12-23,Groceries,947.34,UPI,BigBasket weekly groceries
+TXN0486,2026-12-24,Shopping,2130.15,UPI,Myntra clothing purchase
+TXN0487,2026-12-25,Education,477.48,Debit Card,Textbook from the college store
+TXN0488,2026-12-26,Transport,27.76,UPI,City bus ticket
+TXN0489,2026-12-26,Shopping,2327.9,Debit Card,Flipkart accessory
+TXN0490,2026-12-26,Education,561.23,Cash,Textbook from the college store
+TXN0491,2026-12-26,Shopping,1029.99,Cash,Mobile accessories
+TXN0492,2026-12-26,Travel,588.35,Cash,Cab to the railway station
+TXN0493,2026-12-28,Transport,59.07,UPI,City bus ticket
+TXN0494,2026-12-28,Transport,982.31,Cash,Petrol fill
+TXN0495,2026-12-30,Entertainment,590.45,Debit Card,College fest ticket
+TXN0496,2026-12-30,Entertainment,314.62,UPI,College fest ticket
+TXN0497,2026-12-30,Food,224.34,UPI,Cafe coffee and snack
+TXN0498,2026-12-31,Groceries,264.25,UPI,Blinkit quick grocery order
+TXN0499,2026-12-31,Shopping,2883.17,UPI,Amazon order
+TXN0500,2026-12-31,Entertainment,398.32,Cash,Netflix monthly subscription
