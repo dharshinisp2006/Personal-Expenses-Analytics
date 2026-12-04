@@ -1,4 +1,6 @@
+## 🚀 Live Dashboard
 
+**Explore the project here:** [Personal Expense Analytics Dashboard](https://personal-expenses-analytics-ydgoeddjungpnzkquqqrpf.streamlit.app/)
 # Personal Expense Analytics
 
 ## Project Overview
